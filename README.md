@@ -61,7 +61,8 @@ The file is about 150 MB, which is over GitHub's 100 MB limit, so **it is not in
 ├── app.py                        # Streamlit demo app
 ├── agent_bundle.joblib           # trained agent (loaded by app.py)
 ├── sample_transactions.csv       # 10 demo transactions for the app
-├── Fraud_Detection_Report.pdf    # project report
+└── report/
+    ├── Fraud_Detection_Report.pdf     # project report               
 ├── requirements.txt
 ├── .gitignore
 ├── README.md
