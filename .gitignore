@@ -10,6 +10,5 @@ ml_*.csv
 anomaly_*.csv
 decisions_test.csv
 rule_thresholds.json
-*.joblib
 .ipynb_checkpoints/
 __pycache__/
