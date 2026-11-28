@@ -11,7 +11,7 @@ Most fraud projects only classify a transaction as fraud or genuine. But a misse
 ## How it works
 
 | Module | Idea | 
-|---|---|---|
+|---|---|
 | Rule-based reasoning | 7 IF-THEN rules with forward chaining | 
 | Naive Bayes | Bayes' theorem gives P(fraud given the transaction) | 
 | Machine learning | Logistic Regression, Decision Tree, Random Forest (100 trees) | 
