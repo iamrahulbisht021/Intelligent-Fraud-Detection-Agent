@@ -56,7 +56,7 @@ The file is about 150 MB, which is over GitHub's 100 MB limit, so **it is not in
 
 ```
 .
-├── ai_project.ipynb              # full workflow: data prep, rules, Naive Bayes, ML models, anomaly detection, decision layer, figures
+├── code_file.ipynb              # full workflow: data prep, rules, Naive Bayes, ML models, anomaly detection, decision layer, figures
 ├── fraud_agent.py                # builds the agent and makes explainable decisions
 ├── app.py                        # Streamlit demo app
 ├── agent_bundle.joblib           # trained agent (loaded by app.py)
