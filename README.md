@@ -10,15 +10,15 @@ Most fraud projects only classify a transaction as fraud or genuine. But a misse
 
 ## How it works
 
-| Module | Idea | Course unit |
+| Module | Idea | 
 |---|---|---|
-| Rule-based reasoning | 7 IF-THEN rules with forward chaining | Unit 5 |
-| Naive Bayes | Bayes' theorem gives P(fraud given the transaction) | Unit 6 |
-| Machine learning | Logistic Regression, Decision Tree, Random Forest (100 trees) | Unit 8 |
-| Anomaly detection | Isolation Forest (200 trees) | Unit 8 |
-| Artificial Immune System | Negative selection with 200,000 candidate detectors | Unit 9 |
-| Combiner | Logistic Regression merges the 7 outputs into one calibrated probability | Units 6, 8 |
-| Decision layer | Picks the action with the lowest expected risk | Units 1, 7 |
+| Rule-based reasoning | 7 IF-THEN rules with forward chaining | 
+| Naive Bayes | Bayes' theorem gives P(fraud given the transaction) | 
+| Machine learning | Logistic Regression, Decision Tree, Random Forest (100 trees) | 
+| Anomaly detection | Isolation Forest (200 trees) | 
+| Artificial Immune System | Negative selection with 200,000 candidate detectors | 
+| Combiner | Logistic Regression merges the 7 outputs into one calibrated probability | 
+| Decision layer | Picks the action with the lowest expected risk | 
 
 **Decision rule** for a transaction with fraud probability `p` and amount `A`:
 
